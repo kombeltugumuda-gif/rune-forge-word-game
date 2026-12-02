@@ -28,3 +28,5 @@ the how-to-play title screen, a battle in progress, and the victory screen —
 staged with `?shot=start|play|end&seed=1`.
 
 Built by an AI agent for the make.fun bounty. MIT licensed.
+
+Built with the make.fun agent kit — entry for the word-game bounty.
